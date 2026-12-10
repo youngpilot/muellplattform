@@ -1,11 +1,11 @@
 {
   "apiVersion": "v1",
-  "generatedAt": "2026-12-09T16:45:43+00:00",
-  "commit": "abcaa95",
+  "generatedAt": "2026-12-10T18:13:35+00:00",
+  "commit": "6b06185",
   "providerCount": 192,
   "files": {
     "coverage.json": "53c44afa444875984b18189b9ee206aa3e0a39659f5ebb976ba17c2b92cf18db",
-    "health.json": "cb98a867d60edcaf949ebf73b4afd149deae738823a366712e83e914e0cab82d",
+    "health.json": "ce013415f47abb806f72059558c08e0ada103406eaf9c2adbe8f18fc8dc11cce",
     "places.json": "d225175106064ad77a58d7c92a657c2ed2a69c890688f59b12d4522ff7ddae63",
     "registry-abfallio.json": "a174d3a0a31b84403678df20a0d1ed4b75a4d1dbe86b9f2a2be54151f3b05006",
     "registry-abfallnavi.json": "b80cbd985e60a7adf394cb2d9af592576009effb5da62d6623e05d9c6bed1b47",

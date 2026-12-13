@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-12T18:18:56+00:00",
+  "checkedAt": "2026-12-13T17:49:01+00:00",
   "systems": {
     "bsr": {
-      "ok": false,
-      "error": "HTTP Error 500: "
+      "ok": true,
+      "checkedProviders": 1
     },
     "awido": {
       "ok": true,
